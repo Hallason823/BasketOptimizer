@@ -1,0 +1,9 @@
+[
+  { "product": "rice_1kg", "quantity": 10, "price": 55.00 },
+  { "product": "beans_1kg", "quantity": 10, "price": 79.90 },
+  { "product": "pasta_500g", "quantity": 20, "price": 72.00 },
+  { "product": "coffee_250g", "quantity": 20, "price": 199.00 },
+  { "product": "sugar_1kg", "quantity": 10, "price": 45.90 },
+  { "product": "oil_900ml", "quantity": 20, "price": 149.00 },
+  { "product": "milk_1l", "quantity": 12, "price": 64.80 }
+]

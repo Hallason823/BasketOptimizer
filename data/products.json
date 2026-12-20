@@ -1,0 +1,9 @@
+[
+  { "name": "rice_1kg", "type": "grain", "description": "White rice, 1 kg pack" },
+  { "name": "beans_1kg", "type": "grain", "description": "Black beans, 1 kg pack" },
+  { "name": "pasta_500g", "type": "pasta", "description": "Spaghetti, 500 g pack" },
+  { "name": "coffee_250g", "type": "beverage", "description": "Ground coffee, 250 g pack" },
+  { "name": "sugar_1kg", "type": "sweetener", "description": "Refined sugar, 1 kg pack" },
+  { "name": "oil_900ml", "type": "oil", "description": "Soybean oil, 900 ml bottle" },
+  { "name": "milk_1l", "type": "dairy", "description": "UHT whole milk, 1 L carton" }
+]
